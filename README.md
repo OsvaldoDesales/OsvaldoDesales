@@ -9,12 +9,11 @@ Convierto datos de ventas en decisiones: limpieza, análisis, dashboards y model
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Librerías:** pandas · NumPy · Matplotlib · Seaborn · scikit-learn · statsmodels
-**Técnicas:** limpieza y EDA · clustering (K-Means) · series de tiempo (ARIMA/SARIMA) · modelado de datos · dashboards
+**Librerías:** pandas | NumPy | Matplotlib | Seaborn | scikit-learn | statsmodels
+**Técnicas:** limpieza y EDA | clustering (K-Means) | series de tiempo (ARIMA/SARIMA) | modelado de datos | dashboards
 
 ## 📂 Proyectos destacados
 - **Predicción de ventas 2025 – Más Visión**: SARIMA con 1 % de error (MAPE), dashboard de 6 páginas en Power BI. *(enlace al repo)*
