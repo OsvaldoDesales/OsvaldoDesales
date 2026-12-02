@@ -27,4 +27,4 @@ Convierto datos de ventas en decisiones: limpieza, análisis, dashboards y model
 - **Inglés**: programa de 6 niveles completado en Quick Learning (online)
 
 ## 📫 Contacto
-[LinkedIn](www.linkedin.com/in/osvaldo-desales-data-science) | [Kaggle](https://www.kaggle.com/osvaldodesales)
+[LinkedIn](https://www.linkedin.com/in/osvaldo-desales-data-science) | [Kaggle](https://www.kaggle.com/osvaldodesales)
