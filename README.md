@@ -14,6 +14,7 @@ Convierto datos de ventas en decisiones: limpieza, análisis, dashboards y model
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 **Librerías:** pandas | NumPy | Matplotlib | Seaborn | scikit-learn | statsmodels
+
 **Técnicas:** limpieza y EDA | clustering (K-Means) | series de tiempo (ARIMA/SARIMA) | modelado de datos | dashboards
 
 ## 📂 Proyectos destacados
