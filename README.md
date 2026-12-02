@@ -17,8 +17,8 @@ Convierto datos de ventas en decisiones: limpieza, análisis, dashboards y model
 **Técnicas:** limpieza y EDA | clustering (K-Means) | series de tiempo (ARIMA/SARIMA) | modelado de datos | dashboards
 
 ## 📂 Proyectos destacados
-- **Predicción de ventas 2025 – Más Visión**: SARIMA con 1 % de error (MAPE), dashboard de 6 páginas en Power BI. *(enlace al repo)*
-- **Insights de ventas y predicción – Empresa aliada**: SQL, Power BI, K-Means y ARIMA/SARIMA. *(enlace al repo)*
+- **Predicción de ventas 2025 – Más Visión**: SARIMA con 1 % de error (MAPE), dashboard de 6 páginas en Power BI. [Ver proyecto](https://github.com/OsvaldoDesales/prediccion-ventas-masvision)
+  
 
 ## 🎓 Formación
 - **Ingeniería en Sistemas**: en curso, egreso estimado 2027
